@@ -2,3 +2,5 @@
 node_modules/
 .devenv/
 .direnv/
+.den/.cache
+.den/.gc-root
